@@ -1,35 +1,17 @@
-MD. HABIBUL BASHAR
+# Legendary Pokémon Analysis
 
-University: University of Information Technology and Sciences (UITS)
+A small data analysis notebook that compares the base stats of Legendary and non-Legendary Pokémon.
 
-Department: Computer Science and Engineering (CSE)
+It uses a sample of 10 first-generation Pokémon (4 Legendary, 6 not), so it is a practice project in Pandas and charts, not a full study.
 
+## What it does
 
-📌 Project Overview
-This project is a data analysis script written in Python that explores the statistical differences between Legendary and Non-Legendary Pokémon. Using the Pandas library for data manipulation and Matplotlib for visualization, the script calculates the average base statistics (HP, Attack, Defense, etc.) to quantitatively demonstrate the "power gap" inherent in Legendary Pokémon designs.
+- Loads the data with Pandas and groups it by Legendary status
+- Compares average HP, Attack, Defense, Special Attack, Special Defense and Speed
+- Draws a bar chart, histograms, a box plot by type and an Attack vs Defense scatter plot
 
-🚀 Features
-Data Loading: Ingests raw Pokémon data (CSV format) directly within the script.
+## Next step
 
-Data Grouping: Aggregates data based on the Legendary boolean flag.
+Repeat the analysis on a complete Pokémon dataset.
 
-Statistical Analysis: Calculates the mean values for all major battle statistics:
-
-HP
-
-Attack & Defense
-
-Special Attack & Special Defense
-
-Speed
-
-Visualization: Generates a comparative bar chart to visualize the stat disparity.
-
-🛠️ Technologies Used
-Python 3.10+
-
-Pandas: For DataFrame creation, grouping, and aggregation.
-
-Matplotlib: For plotting the statistical comparison bar chart.
-
-IO (Standard Lib): For parsing string-based CSV data.
+**Built with:** Python, Pandas, Matplotlib, Seaborn
