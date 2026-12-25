@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legendary or not?</title>
+<meta name="description" content="Can you tell a Legendary Pokémon from six numbers? Play against a one-line rule, then see how it works on all 1,025 species.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23143029'/><path d='M7 24V16h4v8zM14 24V11h4v13zM21 24V6h4v18z' fill='%23f0b429'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="game" aria-labelledby="t">
+    <div class="say">
+      <h1 id="t">Legendary or not?</h1>
+      <p>These six numbers belong to one Pokémon. You decide, and so does a rule that only adds them up. Best of ten.</p>
+      <p class="score" id="score" aria-live="polite"></p>
+    </div>
+    <div class="play">
+      <div id="bars" class="bars" role="img"></div>
+      <p id="catch" class="catch" hidden></p>
+      <div id="verdict" class="verdict" aria-live="polite"></div>
+      <div class="acts" id="acts"></div>
+    </div>
+  </section>
+
+  <section class="field" aria-labelledby="f">
+    <h2 id="f">Every species in one picture</h2>
+    <p>Each mark is one of 1,025 species, placed by the total of its six stats. Move the line. Everything on the right gets called Legendary.</p>
+    <canvas id="dots" role="img" aria-label="All species placed by total stats. Legendary and Mythical species are gold and mostly sit at 580 or more."></canvas>
+    <label class="cut">Cut-off <input id="cut" type="range" min="400" max="720" step="10" value="580"><output id="cutv">580</output></label>
+    <p id="count" class="count" aria-live="polite"></p>
+    <p id="who" class="who">Tap a column to see who is there.</p>
+  </section>
+
+  <section class="found" aria-labelledby="w">
+    <h2 id="w">What the study found</h2>
+    <p><b>A bigger model didn't help.</b> On Pokémon it had never seen, the one-line rule scored an F1 of 0.76. A random forest with all six stats scored 0.75, which is no better.</p>
+    <p><b>One more fact did.</b> With the catch rate added, the forest reached 0.92. Half of all Legendary and Mythical species have a catch rate of 3 or less. For everyone else, the middle value is 75.</p>
+    <p><b>The mistakes make sense.</b> The forest is fooled by Dragapult and Garchomp, which are built as strongly as many Legendaries. It misses Cosmog, a Legendary that starts out tiny.</p>
+    <p><a href="https://github.com/habibulbashar-dev/Legendary-Pok-mon-Analysis">Read the method, code and full results</a></p>
+  </section>
+</main>
+<footer><p>By Md Habibul Bashar. “Legendary” here includes Mythical species. Data from <a href="https://pokeapi.co">PokéAPI</a>. Pokémon names are trademarks of Nintendo. This is an unofficial study, not connected with Nintendo, Game Freak or The Pokémon Company.</p></footer>
+<script src="core.js"></script><script src="app.js"></script>
+</body>
+</html>

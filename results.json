@@ -1,0 +1,147 @@
+{
+  "species": 1025,
+  "legendary_or_mythical": 94,
+  "repeats": 10,
+  "methods": {
+    "One rule: total stats": {
+      "mean": {
+        "f1": 0.761,
+        "precision": 0.756,
+        "recall": 0.767,
+        "average_precision": 0.764
+      },
+      "sd": {
+        "f1": 0.019,
+        "precision": 0.038,
+        "recall": 0.003,
+        "average_precision": 0.01
+      },
+      "unseen_generation": {
+        "f1": 0.774,
+        "precision": 0.783,
+        "recall": 0.766,
+        "average_precision": 0.77
+      }
+    },
+    "Logistic regression: six stats": {
+      "mean": {
+        "f1": 0.664,
+        "precision": 0.767,
+        "recall": 0.586,
+        "average_precision": 0.785
+      },
+      "sd": {
+        "f1": 0.008,
+        "precision": 0.02,
+        "recall": 0.011,
+        "average_precision": 0.009
+      },
+      "unseen_generation": {
+        "f1": 0.619,
+        "precision": 0.703,
+        "recall": 0.553,
+        "average_precision": 0.757
+      }
+    },
+    "Random forest: six stats and total": {
+      "mean": {
+        "f1": 0.749,
+        "precision": 0.795,
+        "recall": 0.709,
+        "average_precision": 0.812
+      },
+      "sd": {
+        "f1": 0.013,
+        "precision": 0.022,
+        "recall": 0.009,
+        "average_precision": 0.006
+      },
+      "unseen_generation": {
+        "f1": 0.744,
+        "precision": 0.779,
+        "recall": 0.713,
+        "average_precision": 0.781
+      }
+    },
+    "Random forest: stats and catch rate": {
+      "mean": {
+        "f1": 0.924,
+        "precision": 0.926,
+        "recall": 0.922,
+        "average_precision": 0.94
+      },
+      "sd": {
+        "f1": 0.007,
+        "precision": 0.011,
+        "recall": 0.012,
+        "average_precision": 0.007
+      },
+      "unseen_generation": {
+        "f1": 0.876,
+        "precision": 0.85,
+        "recall": 0.904,
+        "average_precision": 0.858
+      }
+    }
+  },
+  "cutoff_on_all_data": 580,
+  "f1_forest_minus_rule_95": [
+    -0.026,
+    0.068
+  ],
+  "f1_catch_rate_minus_stats_95": [
+    0.1,
+    0.241
+  ],
+  "forest_false_alarms": [
+    "Tyranitar",
+    "Slaking",
+    "Garchomp",
+    "Hydreigon",
+    "Goodra",
+    "Kommo-o",
+    "Dragapult",
+    "Scream Tail",
+    "Iron Valiant",
+    "Walking Wake",
+    "Iron Leaves",
+    "Archaludon",
+    "Gouging Fire",
+    "Raging Bolt",
+    "Iron Boulder",
+    "Iron Crown"
+  ],
+  "forest_misses": [
+    "Deoxys",
+    "Phione",
+    "Landorus",
+    "Type: Null",
+    "Silvally",
+    "Tapu Koko",
+    "Tapu Lele",
+    "Tapu Bulu",
+    "Cosmog",
+    "Cosmoem",
+    "Necrozma",
+    "Meltan",
+    "Melmetal",
+    "Kubfu",
+    "Urshifu",
+    "Regidrago",
+    "Glastrier",
+    "Calyrex",
+    "Wo-Chien",
+    "Chien-Pao",
+    "Ting-Lu",
+    "Chi-Yu",
+    "Okidogi",
+    "Munkidori",
+    "Fezandipiti",
+    "Ogerpon",
+    "Terapagos"
+  ],
+  "median_catch_rate": {
+    "0": 75.0,
+    "1": 3.0
+  }
+}
