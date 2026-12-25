@@ -1,6 +1,6 @@
 :root{--ground:#dfeae3;--ink:#143029;--soft:#47635a;--gold:#e5a50a;--deepgold:#8a5a00;--other:#7d9d90;--line:#b9cdc2;--sheet:#f7fbf8;--bad:#a5321f}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
+body{margin:0;overflow-x:clip;background:var(--ground);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
 main{max-width:1040px;margin:0 auto;padding:0 20px}
 h1,h2{font-family:Gabarito,system-ui,sans-serif;font-weight:700;line-height:1;margin:0;text-wrap:balance}
 h1{font-size:clamp(46px,9vw,88px);letter-spacing:-.03em}
@@ -24,7 +24,7 @@ a{color:inherit;text-underline-offset:3px}
 button{font:700 17px "Atkinson Hyperlegible",sans-serif;border:0;border-radius:11px;padding:13px 18px;min-height:48px;cursor:pointer;background:var(--gold);color:var(--ink)}
 button.alt{background:#fff}
 button.quiet{background:none;color:#fff;text-decoration:underline;text-underline-offset:4px;padding-inline:8px}
-.field{background:var(--sheet);margin:0 calc(50% - 50vw);padding:52px max(20px,calc(50vw - 500px))}
+.field{background:var(--sheet);margin:0 calc(50% - 50vw);padding:52px max(calc(50vw - 50% + 20px),calc(50vw - 500px))}
 canvas{display:block;width:100%;height:340px;margin-top:22px;cursor:pointer;touch-action:pan-y}
 .cut{display:flex;align-items:center;gap:14px;margin-top:14px;font-weight:700}
 .cut input{flex:1;accent-color:var(--ink);height:32px;min-width:0}
